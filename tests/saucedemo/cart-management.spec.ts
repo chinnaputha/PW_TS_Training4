@@ -11,6 +11,7 @@ test.describe('Cart management', () => {
     await page.getByRole('textbox', { name: 'Password' }).fill('secret_sauce');
     await page.getByRole('button', { name: 'Login' }).click();
     await expect(page).toHaveURL(/\/inventory\.html$/);
+    console.log('Inventory page URL:', page.url()); 
     await expect(page.getByText('Products', { exact: true })).toBeVisible();
 
     // 2. Click Add to cart for Sauce Labs Onesie and Sauce Labs Bike Light.
