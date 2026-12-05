@@ -1,4 +1,4 @@
-name: 🎭 Playwright Tests 
+name: 🎭 Playwright Latest Tests 
   
 on: 
   push: 
@@ -54,8 +54,8 @@ jobs:
       - name: 🎭 Install Playwright Browsers 
         run: npx playwright install --with-deps 
   
-      - name: ⚙️ Create .env File 
-        run: Copy-Item .env.example .env 
+      # - name: ⚙️ Create .env File 
+      # - run: Copy-Item .env.example .env 
   
       - name: 🧪 Run Playwright Tests 
         run: | 
