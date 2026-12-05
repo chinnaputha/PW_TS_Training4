@@ -6,7 +6,7 @@ import { expect, test } from '@playwright/test';
 
 
 test.describe('Product discovery', () => {
-  test('Sort inventory and inspect a product detail', async ({ page }) => {
+  test('@regressionSort inventory and inspect a product detail', async ({ page }) => {
     // 1. Sign in with standard_user / secret_sauce.
     await page.goto('https://www.saucedemo.com/');
     await page.getByRole('textbox', { name: 'Username' }).fill('standard_user');

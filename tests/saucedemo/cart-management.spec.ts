@@ -4,7 +4,7 @@ import { expect, test } from '@playwright/test';
 // seed: tests/seed.spec.ts
 
 test.describe('Cart management', () => {
-  test('Add products to the cart and remove an item', async ({ page }) => {
+  test('@sanity Add products to the cart and remove an item', async ({ page }) => {
     // 1. Sign in with standard_user / secret_sauce and open the inventory page.
     await page.goto('https://www.saucedemo.com/');
     await page.getByRole('textbox', { name: 'Username' }).fill('standard_user');

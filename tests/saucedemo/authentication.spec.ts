@@ -4,7 +4,7 @@ import { expect, test } from '@playwright/test';
 // seed: tests/seed.spec.ts
 
 test.describe('Authentication', () => {
-  test('Standard user can sign in to the storefront', async ({ page, browser }) => {
+  test('@smoke Standard user can sign in to the storefront', async ({ page, browser }) => {
     // 1. Open https://www.saucedemo.com/ in a fresh browser context.
     await page.goto('https://www.saucedemo.com/');
     await expect(page.getByRole('textbox', { name: 'Username' })).toBeVisible();
